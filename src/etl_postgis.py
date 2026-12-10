@@ -32,3 +32,10 @@ if __name__ == "__main__":
     load_layer_to_postgis(
         DATA_DIR / "estaciones_subte.geojson", "estaciones_subte")
     print("Spatial ETL completed successfully.")
+
+
+
+
+
+
+
