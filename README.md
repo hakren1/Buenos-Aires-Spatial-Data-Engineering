@@ -2,7 +2,7 @@
 
 End-to-end spatial data engineering and urban mobility accessibility analysis for the Autonomous City of Buenos Aires (CABA), integrating **Python**, **PostgreSQL/PostGIS**, and **QGIS**.
 
-![Buenos Aires Subte Accessibility Map](outputs/mapa_subte_buenos_aires.png)
+![Buenos Aires Subte Accessibility Map](outputs/mapa_subte_buenos_aires.jpg)
 
 ## Architecture & Workflow
 1. **Spatial ETL (`src/etl_postgis.py`):** Automated ingestion and schema standardization of official open geospatial datasets (`barrios` and `estaciones_subte` from *Buenos Aires Data*) into a PostgreSQL/PostGIS database using `GeoPandas`, `SQLAlchemy`, and `psycopg`.
